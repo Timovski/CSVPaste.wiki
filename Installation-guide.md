@@ -8,7 +8,7 @@ C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\ManagementStudio\Exte
 ```
 The first time SSMS starts after you’ve pasted the folder it will show a warning message that something is wrong with the extension. 
 
-![Warning Message](https://github.com/Timovski/Assets/blob/master/CSVPaste/Image01.png)
+![Warning Message](https://raw.githubusercontent.com/Timovski/Assets/master/CSVPaste/Image01.png)
 
 Select “No” and restart SSMS. The next time it starts the extension will work properly.
 To find out more about the warning message see the [Known issues and limitations](https://github.com/Timovski/CSVPaste/wiki/Known-issues-and-limitations) section of the wiki.
