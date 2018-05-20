@@ -1,4 +1,4 @@
-To set up the extension just download the latest release from the [releases section](https://github.com/Timovski/CSVPaste/releases). When the download finishes, just unzip the folder, copy it, and paste it into the SSMS extensions folder. By default for SSMS 17 this should be:
+To set up the extension, download the latest release from the [releases section](https://github.com/Timovski/CSVPaste/releases). When the download finishes, just unzip the folder, copy it, and paste it into the SSMS extensions folder. By default for SSMS 17 this should be:
 ```
 C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\ManagementStudio\Extensions\
 ```
