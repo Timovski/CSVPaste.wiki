@@ -1,7 +1,5 @@
 ### A warning message is displayed by SSMS after the extension has been copied to the extensions folder.
 
-![Warning Message](https://github.com/Timovski/Assets/blob/master/CSVPaste/Image01.png)
-
 This is due to the internal extension validation that is performed by SSMS every time it starts. SSMS only loads extensions that are white listed by the SSMS team at Microsoft and rejects everything else. There is a way to work around this but unfortunately it leaves the user with a warning message that he needs to select “No” to. Selecting “No” tells SSMS to skip the validation for this particular extension the next time it starts up. The extension itself won’t be loaded when SSMS starts but the flag to skip its validation will be set in the registry. The next time SSMS starts the validation will be skipped and the extension will load properly.
 
 ### The extension pastes the column header along with the copied data when pasting text values.
